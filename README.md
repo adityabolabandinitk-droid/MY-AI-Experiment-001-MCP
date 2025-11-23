@@ -109,3 +109,6 @@ To fully implement the MCP features:
 ### Linting and Typing Check
 
 There are no lint or type checks implemented.
+
+![MCP-Inspector](https://github.com/user-attachments/assets/70304676-119f-47cf-b78d-c50d3a0d3dc3)
+
